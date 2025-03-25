@@ -9,10 +9,10 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@ai-sdk/react": "^0.0.4",
+    "@ai-sdk/react": "^1.2.1",
     "@literalai/client": "^0.0.509",
     "ai": "^3.1.13",
-    "next": "14.2.3",
+    "next": "14.2.25",
     "node-loader": "^2.0.0",
     "openai": "^4.47.1",
     "react": "^18",

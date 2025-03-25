@@ -18,7 +18,7 @@
     "clsx": "^2.1.1",
     "form-data": "^4.0.0",
     "mime-types": "^2.1.35",
-    "next": "14.2.4",
+    "next": "14.2.25",
     "node-loader": "^2.0.0",
     "openai": "^4.50.0",
     "react": "^18",
