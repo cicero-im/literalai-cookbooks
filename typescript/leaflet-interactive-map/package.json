@@ -11,11 +11,11 @@
   "dependencies": {
     "@ai-sdk/openai": "0.0.36",
     "@literalai/client": "0.0.506",
-    "ai": "3.2.19",
+    "ai": "3.4.33",
     "leaflet": "^1.9.4",
     "leaflet-defaulticon-compatibility": "^0.1.2",
     "leaflet-geosearch": "^4.0.0",
-    "next": "14.2.3",
+    "next": "15.5.18",
     "openai": "^4.49.1",
     "react": "^18",
     "react-dom": "^18",
